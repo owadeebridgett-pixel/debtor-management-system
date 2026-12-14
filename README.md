@@ -6,7 +6,7 @@ Designed for finance teams and B2B businesses, DebtorIQ eliminates manual debtor
 
 ---
 
-## 🎯 Business Problem & Impact
+## Business Problem & Impact
 
 Manual debtor management relies on spreadsheets, calendar reminders, and repetitive email drafting—leading to delayed cash inflows, inconsistent follow-ups, and poor visibility for finance leadership.
 
@@ -17,7 +17,7 @@ Manual debtor management relies on spreadsheets, calendar reminders, and repetit
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
 [Schedule Trigger: Daily @ 08:00]
